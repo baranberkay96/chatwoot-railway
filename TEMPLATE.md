@@ -1,8 +1,8 @@
-# Chatwoot v4 Omnichannel Support Desk — composer spec
+# Chatwoot Omnichannel Support Desk — composer spec
 
 | Field | Value |
 |---|---|
-| Listing name | **Chatwoot v4 Omnichannel Support Desk** (version label `v4` = Chatwoot major; tags are `v4.18.0`) |
+| Listing name | **Chatwoot Omnichannel Support Desk** (version label `v4` = Chatwoot major; tags are `v4.18.0`) |
 | Description | Live chat, email, WhatsApp Cloud API and social inbox with AI assist. (81 chars, unchanged — see caveats under Open questions) |
 | Category | Automation |
 | Tags | chatwoot, customer-support, live-chat, helpdesk, omnichannel, intercom-alternative |

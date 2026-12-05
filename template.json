@@ -1,5 +1,5 @@
 {
-  "name": "Chatwoot v4 Omnichannel Support Desk",
+  "name": "Chatwoot Omnichannel Support Desk",
   "description": "Live chat, email, WhatsApp Cloud API and social inbox with AI assist.",
   "category": "Automation",
   "tags": [
@@ -418,5 +418,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Chatwoot v4 Omnichannel Support Desk"
 }
